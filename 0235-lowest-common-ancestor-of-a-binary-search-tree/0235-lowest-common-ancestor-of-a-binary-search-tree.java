@@ -25,8 +25,5 @@ class Solution {
         else{
             return (left==null)?right:left;
         }
-        
-
-
     }
 }
